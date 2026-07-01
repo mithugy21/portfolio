@@ -3,12 +3,12 @@ margin:0;
 padding:0;
 box-sizing:border-box;
 font-family:Segoe UI,sans-serif;
+scroll-behavior:smooth;
 }
 
 body{
 background:#0f172a;
 color:white;
-scroll-behavior:smooth;
 }
 
 .navbar{
@@ -19,27 +19,37 @@ padding:20px 10%;
 background:#111827;
 position:sticky;
 top:0;
+z-index:1000;
 }
 
 .navbar h2{
 color:#38bdf8;
 }
 
-.navbar a{
-margin-left:25px;
+.nav-links{
+display:flex;
+gap:25px;
+}
+
+.nav-links a{
 text-decoration:none;
 color:white;
 font-weight:600;
+transition:.3s;
+}
+
+.nav-links a:hover{
+color:#38bdf8;
 }
 
 .hero{
-height:100vh;
+min-height:100vh;
 display:flex;
 flex-direction:column;
 justify-content:center;
 align-items:center;
 text-align:center;
-padding:20px;
+padding:30px;
 }
 
 .profile{
@@ -48,39 +58,41 @@ height:220px;
 border-radius:50%;
 object-fit:cover;
 border:5px solid #38bdf8;
-box-shadow:0 0 35px #38bdf8;
+box-shadow:0 0 30px #38bdf8;
 margin-bottom:30px;
 }
 
 .hero h1{
-font-size:60px;
+font-size:56px;
+line-height:1.2;
 margin-bottom:15px;
 }
 
 .hero p{
 font-size:22px;
-max-width:700px;
-margin-bottom:30px;
 color:#d1d5db;
+margin-bottom:30px;
 }
 
 .buttons{
 display:flex;
 gap:20px;
+flex-wrap:wrap;
+justify-content:center;
 }
 
 .buttons a{
+padding:14px 28px;
 background:#38bdf8;
-padding:14px 30px;
-border-radius:8px;
+color:black;
 text-decoration:none;
-color:#000;
 font-weight:bold;
+border-radius:8px;
 transition:.3s;
 }
 
 .buttons a:hover{
-transform:scale(1.05);
+transform:translateY(-4px);
 }
 
 section{
@@ -89,9 +101,9 @@ padding:80px 10%;
 
 section h2{
 text-align:center;
-font-size:42px;
-margin-bottom:30px;
+font-size:40px;
 color:#38bdf8;
+margin-bottom:35px;
 }
 
 .skills{
@@ -103,22 +115,22 @@ gap:15px;
 
 .skills span{
 background:#1e293b;
-padding:12px 25px;
-border-radius:30px;
+padding:12px 24px;
+border-radius:25px;
 font-size:18px;
 }
 
 .card{
 background:#1e293b;
 padding:30px;
-margin:20px auto;
 border-radius:12px;
-max-width:700px;
+max-width:800px;
+margin:20px auto;
 transition:.3s;
 }
 
 .card:hover{
-transform:translateY(-8px);
+transform:translateY(-5px);
 box-shadow:0 0 20px #38bdf8;
 }
 
@@ -126,7 +138,38 @@ box-shadow:0 0 20px #38bdf8;
 text-align:center;
 }
 
-#contact p{
-font-size:20px;
-margin:10px;
+#contact a{
+color:#38bdf8;
+text-decoration:none;
+}
+
+@media(max-width:768px){
+
+.navbar{
+flex-direction:column;
+gap:20px;
+}
+
+.nav-links{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero h1{
+font-size:42px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+.profile{
+width:180px;
+height:180px;
+}
+
+.buttons{
+flex-direction:column;
+}
+
 }
