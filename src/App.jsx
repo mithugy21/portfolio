@@ -23,7 +23,7 @@ export default function App() {
           className="profile"
         />
 
-        <h1>Java Full Stack Developer</h1>
+        <h1>SoftwareDeveloper</h1>
 
         <p>
           MCA Graduate | Java | Spring Boot | React | SQL | Git | AI
